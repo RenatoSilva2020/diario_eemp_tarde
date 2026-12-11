@@ -135,6 +135,7 @@
 
     .modo-nav { 
       display: flex; 
+      flex-wrap: wrap;
       background: #f8fafc; 
       border-radius: var(--radius-md); 
       padding: 6px; 
@@ -863,6 +864,271 @@
       border-color: #94a3b8;
     }
 
+    /* Relatório Individual do Estudante (Secretaria / Supervisão) */
+    .rel-ind-filtros-card {
+      background: #f8fafc;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      margin-bottom: 20px;
+    }
+    .rel-ind-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .rel-ind-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .rel-ind-preset-btn {
+      background: #ffffff;
+      color: var(--secondary-text);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 6px 11px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .rel-ind-preset-btn:hover {
+      border-color: var(--brand-color);
+      color: var(--brand-color);
+      background: var(--brand-light);
+    }
+    .rel-ind-preset-btn.selected {
+      background: var(--brand-color);
+      color: #ffffff;
+      border-color: var(--brand-color);
+    }
+    .rel-ind-banner {
+      background: linear-gradient(135deg, #f8fafc 0%, #f5f3ff 100%);
+      border: 1px solid rgba(139, 92, 246, 0.25);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .rel-ind-kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .rel-ind-kpi {
+      background: #f8fafc;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 12px 10px;
+      text-align: center;
+    }
+    .rel-ind-kpi-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--secondary-text);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .rel-ind-kpi-val {
+      font-size: 20px;
+      font-weight: 800;
+      margin-top: 4px;
+      color: var(--primary-text);
+    }
+    .rel-ind-section-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary-text);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin: 0 0 10px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .rel-ind-atestado-card {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-left: 4px solid #2563eb;
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+    .rel-ind-mes-card {
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      background: #ffffff;
+      margin-bottom: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .rel-ind-mes-header {
+      background: #f8fafc;
+      border-bottom: 1px solid var(--border-color);
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .rel-ind-mes-titulo {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--primary-text);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .rel-ind-mes-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .rel-ind-mes-chip {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      color: var(--secondary-text);
+    }
+    .rel-ind-mes-grid-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      background: #ffffff;
+    }
+    .rel-ind-mes-tabela {
+      width: 100%;
+      min-width: 760px;
+      table-layout: fixed;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    .rel-ind-mes-tabela col.rel-ind-col-lbl-w {
+      width: 6.4%;
+    }
+    .rel-ind-mes-tabela col.rel-ind-col-dia-w {
+      width: 5.85%;
+    }
+    .rel-ind-mes-tabela th, .rel-ind-mes-tabela td {
+      border-right: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+      text-align: center;
+      vertical-align: middle;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+    .rel-ind-mes-tabela tr:last-child td, .rel-ind-mes-tabela tr:last-child th {
+      border-bottom: none;
+    }
+    .rel-ind-mes-tabela tr.rel-ind-bloco-sep th,
+    .rel-ind-mes-tabela tr.rel-ind-bloco-sep td {
+      border-top: 2px solid #cbd5e1;
+    }
+    .rel-ind-mes-tabela th.rel-ind-row-label,
+    .rel-ind-mes-tabela td.rel-ind-row-label {
+      position: sticky;
+      left: 0;
+      z-index: 2;
+      background: #f8fafc;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--secondary-text);
+      text-align: left;
+      padding: 6px 6px;
+      border-right: 1px solid var(--border-color);
+    }
+    .rel-ind-col-data {
+      padding: 6px 2px;
+      background: #f8fafc;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--primary-text);
+    }
+    .rel-ind-col-dia {
+      padding: 4px 2px;
+      background: #ffffff;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--secondary-text);
+      letter-spacing: 0.2px;
+    }
+    .rel-ind-col-reg {
+      padding: 7px 2px;
+      font-size: 14px;
+      font-weight: 800;
+      position: relative;
+    }
+    .rel-ind-col-vazia {
+      background: #ffffff;
+    }
+    .rel-ind-reg-p { color: #059669; background: #ffffff; }
+    .rel-ind-reg-f { color: #dc2626; background: #fef2f2; }
+    .rel-ind-reg-a { color: #2563eb; background: #eff6ff; }
+    .rel-ind-reg-sem { color: #64748b; background: #f8fafc; font-size: 11.5px; font-weight: 700; }
+    .rel-ind-obs-dot {
+      font-size: 9px;
+      font-weight: 800;
+      vertical-align: super;
+      margin-left: 1px;
+      color: inherit;
+    }
+    .rel-ind-mes-obs {
+      background: #f8fafc;
+      border-top: 1px solid var(--border-color);
+      padding: 10px 14px;
+      font-size: 12px;
+    }
+    .rel-ind-mes-obs-title {
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--secondary-text);
+      margin-bottom: 6px;
+    }
+    .rel-ind-obs-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 4px 0;
+      border-bottom: 1px dashed #e2e8f0;
+      color: var(--primary-text);
+      line-height: 1.4;
+    }
+    .rel-ind-obs-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .rel-ind-obs-badge {
+      display: inline-block;
+      min-width: 22px;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 1px 5px;
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+    .rel-ind-obs-badge-a { background: #dbeafe; color: #1d4ed8; }
+    .rel-ind-obs-badge-f { background: #fee2e2; color: #dc2626; }
+    .rel-ind-obs-badge-p { background: #dcfce7; color: #15803d; }
+    .rel-ind-obs-badge-sem { background: #e2e8f0; color: #475569; }
+
     .matriz-container { 
       width: 100%; 
       overflow-x: auto; 
@@ -1086,6 +1352,7 @@
     <symbol id="icon-nav-atestado" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 11h-4v4h-4v-4H6v-4h4V6h4v4h4v4z"/></symbol>
     <symbol id="icon-info" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></symbol>
     <symbol id="icon-sync" viewBox="0 0 24 24"><path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46C19.54 15.03 20 13.57 20 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74C4.46 8.97 4 10.43 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z"/></symbol>
+    <symbol id="icon-nav-individual" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm-2 7c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm5 10H7v-1.25c0-1.66 3.33-2.5 5-2.5s5 .84 5 2.5V19zM13 9V3.5L18.5 9H13z"/></symbol>
   </svg>
 
   <aside id="custom-modal" class="modal-overlay">
@@ -1405,6 +1672,10 @@
             <svg><use href="#icon-nav-atestado"></use></svg>
             <span>ATESTADOS</span>
           </button>
+          <button class="modo-btn" id="modo-relatorio-individual-btn" style="display:none;" onclick="alternarModoNavegacao('relatorio_individual')">
+            <svg><use href="#icon-nav-individual"></use></svg>
+            <span>RELATÓRIO INDIVIDUAL</span>
+          </button>
         </nav>
 
         <div class="selection-group" id="bloco-data" style="display:none;">
@@ -1631,15 +1902,107 @@
           <button class="btn-principal btn-secondary" style="margin-top: 24px; width: 100%; font-size: 14px;" onclick="voltarParaTurmas()">VOLTAR PARA AS TURMAS</button>
         </article>
 
+        <article id="tela-relatorio-individual" class="resultado-section tela-branca" style="display:none;">
+          <header class="header-data" style="justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+            <div style="display:flex; align-items:center; gap:12px; flex:1; min-width:250px;">
+              <div class="icon-circle">
+                <svg style="width: 22px; height: 22px; fill: currentColor;"><use href="#icon-nav-individual"></use></svg>
+              </div>
+              <div class="header-text" id="rel-ind-header-display">
+                <strong>TURMA</strong><br>
+                <span style="font-size:14px; font-weight:500; color:var(--secondary-text);">RELATÓRIO INDIVIDUAL DO ESTUDANTE</span>
+              </div>
+            </div>
+
+            <button class="btn-principal" id="btn-exportar-rel-ind-pdf" style="display:none; width:auto; margin:0; padding:10px 16px; background-color:var(--brand-color); align-items:center; gap:6px;" onclick="exportarRelatorioIndividualPDFClient()">
+              <svg style="width:18px; height:18px; fill:currentColor;"><use href="#icon-pdf"></use></svg> EXPORTAR PDF
+            </button>
+          </header>
+
+          <div class="rel-ind-filtros-card">
+            <div style="margin-bottom:14px;">
+              <label class="selection-label" style="margin-bottom:6px; display:block;">1. Selecionar Estudante da Turma</label>
+              <input type="text" id="rel-ind-busca-aluno" oninput="filtrarEstudantesRelatorioIndividual()" placeholder="Filtrar estudante por nome ou código..." style="width:100%; font-size:13px; padding:10px 12px; margin-bottom:8px;">
+              <select id="rel-ind-select-aluno" onchange="aoAlterarFiltrosRelatorioIndividual()" style="width:100%; font-size:14px; padding:12px 14px;">
+                <option value="">-- Selecione o Estudante --</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="selection-label" style="margin-bottom:6px; display:block;">2. Período do Relatório</label>
+              <div class="rel-ind-presets">
+                <button type="button" class="rel-ind-preset-btn selected" id="preset-rel-ind-mes_atual" onclick="definirPeriodoRelatorioIndividual('mes_atual')">Mês Atual</button>
+                <button type="button" class="rel-ind-preset-btn" id="preset-rel-ind-mes_anterior" onclick="definirPeriodoRelatorioIndividual('mes_anterior')">Mês Anterior</button>
+                <button type="button" class="rel-ind-preset-btn" id="preset-rel-ind-ultimos_30" onclick="definirPeriodoRelatorioIndividual('ultimos_30')">Últimos 30 Dias</button>
+                <button type="button" class="rel-ind-preset-btn" id="preset-rel-ind-ano_todo" onclick="definirPeriodoRelatorioIndividual('ano_todo')">Ano Letivo Completo</button>
+              </div>
+              <div class="rel-ind-grid">
+                <div>
+                  <label style="font-size:11px; font-weight:700; color:var(--secondary-text); text-transform:uppercase; display:block; margin-bottom:5px;">Data Inicial</label>
+                  <input type="date" id="rel-ind-data-inicio" onchange="aoAlterarFiltrosRelatorioIndividual(true)">
+                </div>
+                <div>
+                  <label style="font-size:11px; font-weight:700; color:var(--secondary-text); text-transform:uppercase; display:block; margin-bottom:5px;">Data Final</label>
+                  <input type="date" id="rel-ind-data-fim" onchange="aoAlterarFiltrosRelatorioIndividual(true)">
+                </div>
+              </div>
+            </div>
+
+            <button class="btn-brand" id="btn-gerar-rel-ind" onclick="gerarRelatorioIndividual()">GERAR RELATÓRIO INDIVIDUAL</button>
+          </div>
+
+          <div id="rel-ind-placeholder" style="text-align:center; padding:28px 16px; color:var(--secondary-text); font-size:13.5px; border:1px dashed var(--border-color); border-radius:var(--radius-md); background:#ffffff;">
+            Selecione o estudante e o período desejado acima e clique em <strong>GERAR RELATÓRIO INDIVIDUAL</strong> para visualizar as datas de frequência e os atestados médicos.
+          </div>
+
+          <div id="rel-ind-conteudo" style="display:none;">
+            <div class="rel-ind-banner" id="rel-ind-aluno-banner"></div>
+
+            <div class="rel-ind-kpis" id="rel-ind-kpis"></div>
+
+            <div style="margin-bottom:22px;">
+              <h4 class="rel-ind-section-title">
+                <span>🩺 Atestados Médicos no Período</span>
+                <span id="rel-ind-atestados-count" style="font-size:11px; font-weight:700; color:#2563eb; background:#eff6ff; border:1px solid #bfdbfe; padding:3px 9px; border-radius:6px;">0 registro(s)</span>
+              </h4>
+              <div id="rel-ind-atestados-lista"></div>
+            </div>
+
+            <div>
+              <div class="rel-ind-section-title" style="margin-bottom:6px;">
+                <span>📅 Detalhamento Mensal de Frequência</span>
+                <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                  <button type="button" class="btn-status-toggle btn-status-ativar selected" id="rel-ind-filtro-todos" onclick="alternarFiltroRelatorioIndividual('todos')" style="padding:5px 10px; font-size:11.5px;">Todos</button>
+                  <button type="button" class="btn-status-toggle btn-status-desativar" id="rel-ind-filtro-F" onclick="alternarFiltroRelatorioIndividual('F')" style="padding:5px 10px; font-size:11.5px;">Faltas (F)</button>
+                  <button type="button" class="btn-status-toggle btn-status-remanejar" id="rel-ind-filtro-A" onclick="alternarFiltroRelatorioIndividual('A')" style="padding:5px 10px; font-size:11.5px;">Atestados (A)</button>
+                  <button type="button" class="btn-status-toggle btn-status-ativar" id="rel-ind-filtro-P" onclick="alternarFiltroRelatorioIndividual('P')" style="padding:5px 10px; font-size:11.5px;">Presenças (•)</button>
+                </div>
+              </div>
+              <div style="font-size:11.5px; color:var(--secondary-text); margin-bottom:10px;">
+                Legenda: <strong style="color:#059669;">•</strong> Presença &nbsp;|&nbsp;
+                <strong style="color:#dc2626;">F</strong> Falta &nbsp;|&nbsp;
+                <strong style="color:#2563eb;">A</strong> Atestado Médico &nbsp;|&nbsp;
+                <strong style="color:#64748b;">--</strong> Sem Registro &nbsp;|&nbsp;
+                <strong style="color:#64748b;">-</strong> Em Aberto &nbsp;|&nbsp;
+                <span>* Possui observação abaixo do mês</span>
+              </div>
+              <div id="rel-ind-tabela-wrapper"></div>
+            </div>
+          </div>
+
+          <button class="btn-principal btn-secondary" style="margin-top: 24px; width: 100%; font-size: 14px;" onclick="voltarParaTurmas()">VOLTAR PARA AS TURMAS</button>
+        </article>
+
       </section>
     </section> 
   </main>
 
   <script>
     const GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbziajmQnIikiaPOPrONmbM6cAsyEbOc_02ocqKpgpDG7nxfRnZqqyiOWwBzOEctu9w5HA/exec";
-
-    // Catálogo de turmas principais do diário local (exclusivo para diário de classe)
-    const TURMAS_CONFIG_DIARIO = [
+    const ROTULO_IDENTIFICADOR = "SIMADE";
+    const SENHA_PADRAO_ACESSO = "portomario26";
+    // Catálogo de turmas principais do diário local
+    var TURMAS_CONFIG = [
       { id: "6-ANO-01-TARDE-S", nome: "6º ANO - 01", turno: "Tarde", unidade: "Sede", plan: "1cwlcnhIUCCAUDA2pIRmJUv8Yun57t_RrI3AwT51ed7U" },
       { id: "6-ANO-02-TARDE-S", nome: "6º ANO - 02", turno: "Tarde", unidade: "Sede", plan: "165kFdkQBPyOT69i6AokZaqcpZaLWIpo0oKaeWsW2xq4" },
       { id: "6-ANO-03-TARDE-S", nome: "6º ANO - 03", turno: "Tarde", unidade: "Sede", plan: "1BfG7cJvQ_n78F0lVT3rJes9vTvqkOLvJfSC27yjtotY" },
@@ -1658,24 +2021,12 @@
       { id: "1-REG-LO-TARDE-S", nome: "1º REG - LOG", turno: "Tarde", unidade: "Sede", plan: "1GLBmUB-95oiFtDQOthwuZdk5EzdkYwdmI-NRV80XcLE" },
       { id: "1-REG-TI-TARDE-S", nome: "1º REG - TIM", turno: "Tarde", unidade: "Sede", plan: "1PSUm_S2IgWRHjuA_gLCJoun4fWfrfQlOXINn-upp77Q" }
     ];
-    const ROTULO_IDENTIFICADOR = "SIMADE";
-    const SENHA_PADRAO_ACESSO = "portomario26";
-
-    // Catálogo de turmas do diário local (utilizado como base inicial personalizável pelo usuário)
-    const TURMAS_CONFIG = [
-      { id: "1-REG-01-MANHA-S", nome: "1º REG - 01", turno: "Manhã", unidade: "Sede", plan: "1i4YhQ3zgUweRTlIWGcY5lLqIZGvVaen6dPt7D0Ro1fs" },
-      { id: "1-REG-02-MANHA-S", nome: "1º REG - 02", turno: "Manhã", unidade: "Sede", plan: "1w64OmLVfSPPVyYElKc8rdAJwshePqm_d96zz1fZFOjw" },
-      { id: "2-REG-01-MANHA-S", nome: "2º REG - 01", turno: "Manhã", unidade: "Sede", plan: "1MmJ7hSpo_T9phHWecrw0YOKTSV65IzOo70IOlnDo0mU" },
-      { id: "2-REG-02-MANHA-S", nome: "2º REG - 02", turno: "Manhã", unidade: "Sede", plan: "1qxsunmYueNxmBu3JHJzbzcA_OVJ3VcZQQXHD4vR_36A" },
-      { id: "3-REG-01-MANHA-S", nome: "3º REG - 01", turno: "Manhã", unidade: "Sede", plan: "1O2hREVvwEFExzX7D5bGOK3F6dtR3r5cFMoID281Lyc0" },
-      { id: "3-REG-02-MANHA-S", nome: "3º REG - 02", turno: "Manhã", unidade: "Sede", plan: "1uKW_viRK3X9drJef19auOA7EIEcPgC0hrqqkmhUV12E" }
-    ];
-    // Alias para compatibilidade
-    const TURMAS_CONFIG_DIARIO_LOCAL = TURMAS_CONFIG;
+    var TURMAS_CONFIG_DIARIO = TURMAS_CONFIG;
+    var TURMAS_CONFIG_DIARIO_LOCAL = TURMAS_CONFIG;
 
     // Catálogo de turmas e planilhas configuradas para remanejamento geral (outros turnos/unidades - exclusivo do modal de remanejamento)
     let catalogoRemanejamentoRemoto = [];
-    const TURMAS_CONFIG_REMANEJAMENTO = [
+    var TURMAS_CONFIG_REMANEJAMENTO = [
       { id: "1-REG-01-MANHA-S", nome: "1º REG - 01", turno: "Manhã", unidade: "Sede", plan: "1sa87ELHFQFYYtoxN2jvYphtNEFGRVRtbpoyx9AiuvnY" },
       { id: "1-REG-02-MANHA-S", nome: "1º REG - 02", turno: "Manhã", unidade: "Sede", plan: "14xtJO7ZOWBBh4nhqVkc77Qo8nBkMNl2nF2HuiMNJaSs" },
       { id: "1-REG-03-MANHA-S", nome: "1º REG - 03", turno: "Manhã", unidade: "Sede", plan: "1PcMLGPI2FkBvbqzI4O3Dr0xXrM1FXITzO5wZllpH3p0" },
@@ -1752,6 +2103,15 @@
     ];
 
     function obterRespostaSimuladaGas(prop, args) {
+      if (typeof window !== 'undefined' && window._CONFIG_TURMAS_FROM_GS) {
+        if (prop === 'getTurmasDisponiveis' && Array.isArray(window._CONFIG_TURMAS_FROM_GS.turmas) && window._CONFIG_TURMAS_FROM_GS.turmas.length > 0) {
+          return window._CONFIG_TURMAS_FROM_GS.turmas;
+        }
+        if (prop === 'getTurmasRemanejamento' && Array.isArray(window._CONFIG_TURMAS_FROM_GS.remanejamento) && window._CONFIG_TURMAS_FROM_GS.remanejamento.length > 0) {
+          return window._CONFIG_TURMAS_FROM_GS.remanejamento;
+        }
+      }
+
       const catalogoRemanejar = (typeof TURMAS_CONFIG_REMANEJAMENTO !== 'undefined' && Array.isArray(TURMAS_CONFIG_REMANEJAMENTO))
         ? TURMAS_CONFIG_REMANEJAMENTO
         : [];
@@ -1763,6 +2123,7 @@
             : []);
 
       const catalogoGeral = [...catalogoLocal, ...catalogoRemanejar];
+      const catalogo = catalogoGeral;
 
       if (prop === 'getTurmasDisponiveis') {
         return catalogoLocal;
@@ -1991,6 +2352,144 @@
         };
       }
 
+      if (prop === 'getRelatorioIndividualAluno') {
+        const turmaId = args[0] || '';
+        const nomeEstudante = args[1] || '';
+        const dataInicioISO = args[2] || '';
+        const dataFimISO = args[3] || '';
+        const tObj = catalogo.find(t => t.id === turmaId) || (dbTurmas || []).find(t => t.id === turmaId) || { id: turmaId, nome: turmaId, turno: '', unidade: '' };
+        const normSim = (s) => String(s || '').replace(/\s+/g, ' ').trim().toUpperCase();
+        const chaveUpper = normSim(nomeEstudante);
+        const listaTurmaMem = (typeof alunosRelatorioIndividualAtual !== 'undefined' && Array.isArray(alunosRelatorioIndividualAtual))
+          ? alunosRelatorioIndividualAtual
+          : [];
+        const aluno = listaTurmaMem.find(a =>
+          normSim(a.nome) === chaveUpper || (a.simade && normSim(a.simade) === chaveUpper)
+        ) || SIMULACAO_ESTUDANTES_PADRAO.find(a =>
+          normSim(a.nome) === chaveUpper || (a.simade && normSim(a.simade) === chaveUpper)
+        ) || { simade: '', nome: nomeEstudante, inativo: false, statusHoje: '•' };
+
+        const parseISO = (iso) => {
+          const p = String(iso || '').split('-');
+          if (p.length !== 3) return null;
+          return new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10), 12, 0, 0);
+        };
+        const dtIni = parseISO(dataInicioISO) || new Date();
+        const dtFim = parseISO(dataFimISO) || new Date();
+        const MESES_SIM = ["JANEIRO", "FEVEREIRO", "MARÇO", "ABRIL", "MAIO", "JUNHO", "JULHO", "AGOSTO", "SETEMBRO", "OUTUBRO", "NOVEMBRO", "DEZEMBRO"];
+        const DIAS_SEM_SIM = ["Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado"];
+        const DIAS_ABREV_SIM = ["DOM", "SEG", "TER", "QUA", "QUI", "SEX", "SAB"];
+        const fBR = (d) => String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0') + '/' + d.getFullYear();
+        const fISO = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+
+        let atestadoSim = null;
+        if (typeof window !== 'undefined' && window._ATESTADOS_SIMULADOS && window._ATESTADOS_SIMULADOS[chaveUpper]) {
+          atestadoSim = window._ATESTADOS_SIMULADOS[chaveUpper];
+        }
+        let atestIniTime = null;
+        let atestFimTime = null;
+        if (atestadoSim && atestadoSim.dataInicio) {
+          const dA = parseISO(atestadoSim.dataInicio);
+          if (dA) {
+            atestIniTime = dA.getTime();
+            atestFimTime = atestIniTime + ((parseInt(atestadoSim.qtdDias, 10) || 1) - 1) * 86400000;
+          }
+        }
+
+        const registros = [];
+        let cursor = new Date(dtIni.getTime());
+        let limite = 0;
+        while (cursor.getTime() <= dtFim.getTime() && limite < 370) {
+          limite++;
+          const dow = cursor.getDay();
+          if (dow === 1 || dow === 3 || dow === 5) {
+            const cTime = cursor.getTime();
+            const dISO = fISO(cursor);
+            const dBR = fBR(cursor);
+            let valor = '•';
+            let obs = '';
+            if (aluno.inativo) {
+              valor = '--';
+              obs = 'Estudante inativo/sem vínculo na data';
+            } else if (atestIniTime !== null && cTime >= atestIniTime && cTime <= atestFimTime) {
+              valor = 'A';
+              obs = (atestadoSim && atestadoSim.obs) ? atestadoSim.obs : 'Atestado médico registrado';
+            } else if ((aluno.statusHoje === 'F' || (aluno.faltas > 0 && registros.length % 4 === 1)) && (registros.length % 4 === 1)) {
+              valor = 'F';
+            }
+            const statusCodigo = valor === '•' ? 'PRESENTE' : (valor === 'F' ? 'FALTA' : (valor === 'A' ? 'ATESTADO' : 'SEM_REGISTRO'));
+            registros.push({
+              dataISO: dISO,
+              dataBR: dBR,
+              diaSemana: DIAS_SEM_SIM[dow],
+              diaSemanaAbrev: DIAS_ABREV_SIM[dow],
+              mesNome: MESES_SIM[cursor.getMonth()],
+              valor: valor,
+              statusCodigo: statusCodigo,
+              observacao: obs
+            });
+          }
+          cursor = new Date(cursor.getTime() + 86400000);
+        }
+
+        const atestados = [];
+        let grupoAtual = null;
+        registros.forEach(reg => {
+          if (reg.valor === 'A') {
+            if (!grupoAtual || (reg.observacao && grupoAtual.observacao && reg.observacao !== grupoAtual.observacao)) {
+              if (grupoAtual) atestados.push(grupoAtual);
+              grupoAtual = {
+                dataInicioBR: reg.dataBR,
+                dataFimBR: reg.dataBR,
+                dataInicioISO: reg.dataISO,
+                dataFimISO: reg.dataISO,
+                qtdAulasAbonadas: 1,
+                qtdDiasCorridos: 1,
+                datas: [reg.dataBR],
+                observacao: reg.observacao || ''
+              };
+            } else {
+              grupoAtual.dataFimBR = reg.dataBR;
+              grupoAtual.dataFimISO = reg.dataISO;
+              grupoAtual.qtdAulasAbonadas += 1;
+              grupoAtual.datas.push(reg.dataBR);
+              if (!grupoAtual.observacao && reg.observacao) grupoAtual.observacao = reg.observacao;
+              const d1 = parseISO(grupoAtual.dataInicioISO);
+              const d2 = parseISO(grupoAtual.dataFimISO);
+              if (d1 && d2) {
+                grupoAtual.qtdDiasCorridos = Math.round((d2.getTime() - d1.getTime()) / 86400000) + 1;
+              }
+            }
+          } else if (reg.valor === '•' || reg.valor === 'P' || reg.valor === 'F') {
+            if (grupoAtual) {
+              atestados.push(grupoAtual);
+              grupoAtual = null;
+            }
+          }
+        });
+        if (grupoAtual) atestados.push(grupoAtual);
+
+        const aulasValidas = registros.filter(r => r.valor === '•' || r.valor === 'P' || r.valor === 'F' || r.valor === 'A').length;
+        const totalPresencas = registros.filter(r => r.valor === '•' || r.valor === 'P').length;
+        const totalFaltas = registros.filter(r => r.valor === 'F').length;
+        const totalAtestados = registros.filter(r => r.valor === 'A').length;
+        const totalSemRegistro = registros.filter(r => r.valor === '--' || r.valor === '').length;
+        const frequenciaPercent = aulasValidas > 0 ? Math.round(((aulasValidas - totalFaltas) / aulasValidas) * 100) : 100;
+
+        return {
+          turma: { id: tObj.id || turmaId, nome: tObj.nome || turmaId, turno: tObj.turno || '', unidade: tObj.unidade || '' },
+          aluno: { simade: String(aluno.simade || '').trim(), nome: aluno.nome || nomeEstudante, inativo: !!aluno.inativo },
+          periodo: { dataInicioISO: dataInicioISO, dataFimISO: dataFimISO, dataInicioBR: fBR(dtIni), dataFimBR: fBR(dtFim) },
+          resumo: { totalRegistros: registros.length, aulasValidas, totalPresencas, totalFaltas, totalAtestados, totalSemRegistro, frequenciaPercent },
+          atestados: atestados,
+          registros: registros
+        };
+      }
+
+      if (prop === 'exportarRelatorioIndividualPDF') {
+        return { isPreviewMode: true };
+      }
+
       return { status: 'ok' };
     }
 
@@ -2070,14 +2569,20 @@
       try { history.replaceState({ view: 'login' }, '', '#login'); } catch(e){}
       viewAtual = 'login';
 
-      const catalogoInicial = (typeof TURMAS_CONFIG !== 'undefined' && Array.isArray(TURMAS_CONFIG))
-        ? [...TURMAS_CONFIG]
-        : ((typeof TURMAS_CONFIG_DIARIO_LOCAL !== 'undefined' && Array.isArray(TURMAS_CONFIG_DIARIO_LOCAL))
-            ? [...TURMAS_CONFIG_DIARIO_LOCAL]
-            : []);
+      const catalogoInicial = (typeof window !== 'undefined' && window._CONFIG_TURMAS_FROM_GS && Array.isArray(window._CONFIG_TURMAS_FROM_GS.turmas) && window._CONFIG_TURMAS_FROM_GS.turmas.length > 0)
+        ? [...window._CONFIG_TURMAS_FROM_GS.turmas]
+        : ((typeof TURMAS_CONFIG !== 'undefined' && Array.isArray(TURMAS_CONFIG))
+            ? [...TURMAS_CONFIG]
+            : ((typeof TURMAS_CONFIG_DIARIO_LOCAL !== 'undefined' && Array.isArray(TURMAS_CONFIG_DIARIO_LOCAL))
+                ? [...TURMAS_CONFIG_DIARIO_LOCAL]
+                : []));
       if (catalogoInicial.length > 0) {
         dbTurmas = catalogoInicial;
         atualizarInterface();
+      }
+
+      if (typeof window !== 'undefined' && window._CONFIG_TURMAS_FROM_GS && Array.isArray(window._CONFIG_TURMAS_FROM_GS.remanejamento) && window._CONFIG_TURMAS_FROM_GS.remanejamento.length > 0) {
+        catalogoRemanejamentoRemoto = [...window._CONFIG_TURMAS_FROM_GS.remanejamento];
       }
 
       // Busca do Google Apps Script as turmas do diário local configuradas pelo usuário em DB_TURMAS
@@ -2165,6 +2670,8 @@
       document.getElementById('modo-relatorio-btn').classList.toggle('selected', novoModo === 'relatorio_geral');
       const btnAtestados = document.getElementById('modo-atestados-btn');
       if (btnAtestados) btnAtestados.classList.toggle('selected', novoModo === 'atestados');
+      const btnRelInd = document.getElementById('modo-relatorio-individual-btn');
+      if (btnRelInd) btnRelInd.classList.toggle('selected', novoModo === 'relatorio_individual');
       mostrarResultado('');
       atualizarInterface();
     }
@@ -2235,6 +2742,7 @@
       state.turmaId = '';
       alteracoesNaoSalvas = false;
       limparFormularioAtestado();
+      if (typeof relatorioIndividualAtual !== 'undefined') relatorioIndividualAtual = null;
       viewAtual = 'login';
       const btnV = document.getElementById('btn-voltar-painel-header');
       if (btnV) btnV.style.display = 'none';
@@ -2403,34 +2911,38 @@
     let tipoRemanejamentoSelecionado = 'local';
 
     function obterCatalogoRemanejamento() {
-      const listaBase = (typeof TURMAS_CONFIG_REMANEJAMENTO !== 'undefined' && Array.isArray(TURMAS_CONFIG_REMANEJAMENTO))
-        ? [...TURMAS_CONFIG_REMANEJAMENTO]
-        : [];
-      
-      if (Array.isArray(catalogoRemanejamentoRemoto) && catalogoRemanejamentoRemoto.length > 0) {
-        catalogoRemanejamentoRemoto.forEach(t => {
-          if (!listaBase.some(item => item.id === t.id)) {
-            listaBase.push(t);
-          }
-        });
+      const lista = [];
+      const idsInseridos = new Set();
+
+      function adicionar(turma) {
+        if (!turma || !turma.id || idsInseridos.has(turma.id)) return;
+        idsInseridos.add(turma.id);
+        lista.push(turma);
       }
 
-      const turmasLocais = (typeof TURMAS_CONFIG_DIARIO_LOCAL !== 'undefined' && Array.isArray(TURMAS_CONFIG_DIARIO_LOCAL))
-        ? TURMAS_CONFIG_DIARIO_LOCAL
-        : [];
+      // 1. Se recebemos as turmas configuradas de remanejamento do backend (Google Apps Script)
+      if (Array.isArray(catalogoRemanejamentoRemoto) && catalogoRemanejamentoRemoto.length > 0) {
+        catalogoRemanejamentoRemoto.forEach(adicionar);
+      }
+      // 2. Se houver configuração personalizada de remanejamento injetada a partir do codigo.gs
+      else if (typeof window !== 'undefined' && window._CONFIG_TURMAS_FROM_GS && Array.isArray(window._CONFIG_TURMAS_FROM_GS.remanejamento) && window._CONFIG_TURMAS_FROM_GS.remanejamento.length > 0) {
+        window._CONFIG_TURMAS_FROM_GS.remanejamento.forEach(adicionar);
+      }
+      // 3. Fallback para TURMAS_CONFIG_REMANEJAMENTO apenas se nenhuma lista configurada existir
+      else if (typeof TURMAS_CONFIG_REMANEJAMENTO !== 'undefined' && Array.isArray(TURMAS_CONFIG_REMANEJAMENTO)) {
+        TURMAS_CONFIG_REMANEJAMENTO.forEach(adicionar);
+      }
 
-      turmasLocais.forEach(t => {
-        if (!listaBase.some(item => item.id === t.id)) {
-          listaBase.push(t);
-        }
-      });
+      // 4. Incorpora as turmas ativas do diário local (dbTurmas) para permitir remanejamento entre turmas do próprio diário
+      if (Array.isArray(dbTurmas) && dbTurmas.length > 0) {
+        dbTurmas.forEach(adicionar);
+      } else if (typeof window !== 'undefined' && window._CONFIG_TURMAS_FROM_GS && Array.isArray(window._CONFIG_TURMAS_FROM_GS.turmas) && window._CONFIG_TURMAS_FROM_GS.turmas.length > 0) {
+        window._CONFIG_TURMAS_FROM_GS.turmas.forEach(adicionar);
+      } else if (typeof TURMAS_CONFIG !== 'undefined' && Array.isArray(TURMAS_CONFIG)) {
+        TURMAS_CONFIG.forEach(adicionar);
+      }
 
-      (dbTurmas || []).forEach(t => {
-        if (!listaBase.some(item => item.id === t.id)) {
-          listaBase.push(t);
-        }
-      });
-      return listaBase;
+      return lista;
     }
 
     function alternarTipoRemanejamento() {
@@ -2523,6 +3035,16 @@
       
       registrarEstadoNavegacao('modal-remanejar-estudante');
       document.getElementById('modal-remanejar-estudante').style.display = 'flex';
+
+      // Atualiza catálogo de remanejamento do backend caso ainda não tenha sido carregado
+      if (!catalogoRemanejamentoRemoto || catalogoRemanejamentoRemoto.length === 0) {
+        google.script.run.withSuccessHandler(res => {
+          if (res && Array.isArray(res) && res.length > 0) {
+            catalogoRemanejamentoRemoto = res;
+            carregarOpcoesTurmaDestino();
+          }
+        }).getTurmasRemanejamento();
+      }
     }
 
     function fecharModalRemanejar(forcar = false) {
@@ -2648,10 +3170,15 @@
       if (btnAtestados) {
         btnAtestados.style.display = ehAdmin ? 'flex' : 'none';
       }
-      if (!ehAdmin && state.modo === 'atestados') {
+      const btnRelInd = document.getElementById('modo-relatorio-individual-btn');
+      if (btnRelInd) {
+        btnRelInd.style.display = ehAdmin ? 'flex' : 'none';
+      }
+      if (!ehAdmin && (state.modo === 'atestados' || state.modo === 'relatorio_individual')) {
         state.modo = 'diario';
         document.getElementById('modo-diario-btn').classList.add('selected');
         if (btnAtestados) btnAtestados.classList.remove('selected');
+        if (btnRelInd) btnRelInd.classList.remove('selected');
       }
 
       const progressBar = document.getElementById('status-turmas-progress-bar');
@@ -2668,6 +3195,10 @@
         document.getElementById('bloco-data').style.display = 'none';
         document.getElementById('bloco-mes-geral').style.display = 'none';
         document.getElementById('label-turmas-acao').innerText = "Selecione uma turma para lançar Atestado Médico";
+      } else if (state.modo === 'relatorio_individual') {
+        document.getElementById('bloco-data').style.display = 'none';
+        document.getElementById('bloco-mes-geral').style.display = 'none';
+        document.getElementById('label-turmas-acao').innerText = "Selecione uma turma para gerar o Relatório Individual do Estudante";
       } else if (state.modo === 'relatorio_geral') {
         document.getElementById('bloco-data').style.display = 'none';
         document.getElementById('bloco-mes-geral').style.display = 'block';
@@ -2745,6 +3276,13 @@
       } else if (state.modo === 'atestados') {
         mostrarResultado('loading-inline', 'Carregando estudantes da turma', 'Buscando lista de alunos de ' + t.nome + '...');
         abrirTelaAtestados(t);
+      } else if (state.modo === 'relatorio_individual') {
+        if (state.perfil !== 'Secretaria' && state.perfil !== 'Supervisao') {
+          mostrarModal("ACESSO RESTRITO", "O Relatório Individual é exclusivo para os perfis Secretaria e Supervisão.");
+          return;
+        }
+        mostrarResultado('loading-inline', 'Carregando estudantes da turma', 'Buscando lista de alunos de ' + t.nome + '...');
+        abrirTelaRelatorioIndividual(t);
       } else if (state.perfil === 'Professor') {
         mostrarResultado('loading-inline', 'Carregando Diário de Classe', 'Buscando lista de presença...');
         prepararDiario();
@@ -3601,9 +4139,595 @@
     window.fecharModalExcluirAtestado = fecharModalExcluirAtestado;
     window.confirmarExclusaoAtestadoComOpcao = confirmarExclusaoAtestadoComOpcao;
     window.atualizarEstiloOpcaoExclusao = atualizarEstiloOpcaoExclusao;
+    let alunosRelatorioIndividualAtual = [];
+    let relatorioIndividualAtual = null;
+    let filtroRelatorioIndividual = 'todos';
+
+    function formatarISOLocal(d) {
+      const ano = d.getFullYear();
+      const mes = String(d.getMonth() + 1).padStart(2, '0');
+      const dia = String(d.getDate()).padStart(2, '0');
+      return `${ano}-${mes}-${dia}`;
+    }
+
+    function definirPeriodoRelatorioIndividual(preset, silencioso) {
+      const hoje = new Date();
+      let dtIni = new Date(hoje.getFullYear(), hoje.getMonth(), 1, 12, 0, 0);
+      let dtFim = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate(), 12, 0, 0);
+
+      if (preset === 'mes_anterior') {
+        dtIni = new Date(hoje.getFullYear(), hoje.getMonth() - 1, 1, 12, 0, 0);
+        dtFim = new Date(hoje.getFullYear(), hoje.getMonth(), 0, 12, 0, 0);
+      } else if (preset === 'ultimos_30') {
+        dtIni = new Date(hoje.getTime() - 29 * 86400000);
+        dtFim = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate(), 12, 0, 0);
+      } else if (preset === 'ano_todo') {
+        dtIni = new Date(hoje.getFullYear(), 0, 1, 12, 0, 0);
+        dtFim = new Date(hoje.getFullYear(), 11, 31, 12, 0, 0);
+      }
+
+      const inpIni = document.getElementById('rel-ind-data-inicio');
+      const inpFim = document.getElementById('rel-ind-data-fim');
+      if (inpIni) inpIni.value = formatarISOLocal(dtIni);
+      if (inpFim) inpFim.value = formatarISOLocal(dtFim);
+
+      document.querySelectorAll('.rel-ind-preset-btn').forEach(btn => btn.classList.remove('selected'));
+      const btnAtivo = document.getElementById(`preset-rel-ind-${preset}`);
+      if (btnAtivo) btnAtivo.classList.add('selected');
+
+      if (!silencioso) {
+        aoAlterarFiltrosRelatorioIndividual();
+      }
+    }
+
+    function aoAlterarFiltrosRelatorioIndividual(foiDataManual) {
+      if (foiDataManual) {
+        document.querySelectorAll('.rel-ind-preset-btn').forEach(btn => btn.classList.remove('selected'));
+      }
+      // Mantém visualização consistente até que um novo relatório seja gerado
+      const btnPdf = document.getElementById('btn-exportar-rel-ind-pdf');
+      if (btnPdf) btnPdf.style.display = 'none';
+      const conteudo = document.getElementById('rel-ind-conteudo');
+      const placeholder = document.getElementById('rel-ind-placeholder');
+      if (conteudo) conteudo.style.display = 'none';
+      if (placeholder) placeholder.style.display = 'block';
+      relatorioIndividualAtual = null;
+    }
+
+    function escapeHtmlRelInd(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function abreviarDiaSemanaRelInd(dia) {
+      const txt = String(dia || '').trim().toUpperCase();
+      if (!txt) return '';
+      if (txt.indexOf('DOM') === 0) return 'DOM';
+      if (txt.indexOf('SEG') === 0) return 'SEG';
+      if (txt.indexOf('TER') === 0) return 'TER';
+      if (txt.indexOf('QUA') === 0) return 'QUA';
+      if (txt.indexOf('QUI') === 0) return 'QUI';
+      if (txt.indexOf('SEX') === 0) return 'SEX';
+      if (txt.indexOf('SÁB') === 0 || txt.indexOf('SAB') === 0) return 'SAB';
+      return txt.substring(0, 3);
+    }
+
+    function agruparRegistrosPorMesRelInd(registros) {
+      const NOMES_MESES_BR = ["JANEIRO", "FEVEREIRO", "MARÇO", "ABRIL", "MAIO", "JUNHO", "JULHO", "AGOSTO", "SETEMBRO", "OUTUBRO", "NOVEMBRO", "DEZEMBRO"];
+      const grupos = [];
+      const mapa = {};
+      (registros || []).forEach(r => {
+        const iso = String(r.dataISO || '');
+        const partes = iso.split('-');
+        const ano = partes[0] || '';
+        const mesNum = partes[1] ? parseInt(partes[1], 10) : 0;
+        const mesNome = r.mesNome || (mesNum >= 1 && mesNum <= 12 ? NOMES_MESES_BR[mesNum - 1] : 'MÊS');
+        const chave = (ano && partes[1]) ? (ano + '-' + partes[1]) : mesNome;
+        const titulo = ano ? (mesNome + ' / ' + ano) : mesNome;
+        if (!mapa[chave]) {
+          mapa[chave] = { chave: chave, titulo: titulo, mesNome: mesNome, registros: [] };
+          grupos.push(mapa[chave]);
+        }
+        mapa[chave].registros.push(r);
+      });
+      return grupos;
+    }
+
+    function enriquecerAlunoComListaRelInd(dados, nomeEstudante) {
+      if (!dados) return dados;
+      if (!dados.aluno) dados.aluno = { simade: '', nome: nomeEstudante, inativo: false };
+      const normFn = (s) => String(s || '').replace(/\s+/g, ' ').trim().toUpperCase();
+      const alvo = normFn(dados.aluno.nome || nomeEstudante);
+      const encontrado = (alunosRelatorioIndividualAtual || []).find(a =>
+        normFn(a.nome) === alvo || (a.simade && normFn(a.simade) === alvo)
+      );
+      if (encontrado) {
+        if (!String(dados.aluno.simade || '').trim() && encontrado.simade) {
+          dados.aluno.simade = String(encontrado.simade).trim();
+        }
+        if (!dados.aluno.nome && encontrado.nome) {
+          dados.aluno.nome = encontrado.nome;
+        }
+        if (dados.aluno.inativo === undefined) {
+          dados.aluno.inativo = !!encontrado.inativo;
+        }
+      }
+      return dados;
+    }
+
+    function popularSelectEstudantesRelatorioIndividual(termo) {
+      const sel = document.getElementById('rel-ind-select-aluno');
+      if (!sel) return;
+      const valorAnterior = sel.value;
+      const busca = String(termo || '').trim().toUpperCase();
+      const filtrados = (alunosRelatorioIndividualAtual || []).filter(a => {
+        if (!busca) return true;
+        const nome = String(a.nome || '').toUpperCase();
+        const simade = String(a.simade || '').toUpperCase();
+        return nome.includes(busca) || simade.includes(busca);
+      });
+
+      if (filtrados.length === 0) {
+        sel.innerHTML = '<option value="">Nenhum estudante encontrado para o filtro</option>';
+        return;
+      }
+
+      sel.innerHTML = '<option value="">-- Selecione o Estudante --</option>' +
+        filtrados.map(a => {
+          const rotuloInativo = a.inativo ? ' (INATIVO)' : '';
+          const simadeTxt = a.simade ? `${escapeHtmlRelInd(a.simade)} - ` : '';
+          return `<option value="${escapeHtmlRelInd(a.nome)}">${simadeTxt}${escapeHtmlRelInd(a.nome)}${rotuloInativo}</option>`;
+        }).join('');
+
+      if (valorAnterior && filtrados.some(a => a.nome === valorAnterior)) {
+        sel.value = valorAnterior;
+      } else if (busca && filtrados.length === 1) {
+        sel.value = filtrados[0].nome;
+      }
+    }
+
+    function filtrarEstudantesRelatorioIndividual() {
+      const termo = document.getElementById('rel-ind-busca-aluno')?.value || '';
+      popularSelectEstudantesRelatorioIndividual(termo);
+      aoAlterarFiltrosRelatorioIndividual();
+    }
+
+    function abrirTelaRelatorioIndividual(t) {
+      if (state.perfil !== 'Secretaria' && state.perfil !== 'Supervisao') {
+        mostrarModal("ACESSO RESTRITO", "Esta funcionalidade é exclusiva para Secretaria e Supervisão.");
+        return;
+      }
+
+      relatorioIndividualAtual = null;
+      filtroRelatorioIndividual = 'todos';
+
+      const headerEl = document.getElementById('rel-ind-header-display');
+      if (headerEl) {
+        headerEl.innerHTML = `
+          <strong>${escapeHtmlRelInd(t.nome)}</strong><br>
+          <span style="font-size:14px; font-weight:500; color:var(--secondary-text);">
+            RELATÓRIO INDIVIDUAL DO ESTUDANTE • ${escapeHtmlRelInd(t.unidade || '')} ${t.unidade && t.turno ? '(' + escapeHtmlRelInd(t.turno) + ')' : ''}
+          </span>
+        `;
+      }
+
+      const buscaEl = document.getElementById('rel-ind-busca-aluno');
+      if (buscaEl) buscaEl.value = '';
+      definirPeriodoRelatorioIndividual('mes_atual', true);
+      aoAlterarFiltrosRelatorioIndividual();
+
+      const meses = ["JANEIRO", "FEVEREIRO", "MARÇO", "ABRIL", "MAIO", "JUNHO", "JULHO", "AGOSTO", "SETEMBRO", "OUTUBRO", "NOVEMBRO", "DEZEMBRO"];
+      const mesAtual = meses[(new Date()).getMonth()];
+
+      google.script.run
+        .withSuccessHandler(payload => {
+          alunosRelatorioIndividualAtual = (payload && Array.isArray(payload.alunos)) ? payload.alunos : [];
+          popularSelectEstudantesRelatorioIndividual('');
+          mostrarResultado('tela-relatorio-individual');
+        })
+        .withFailureHandler(err => {
+          mostrarResultado('tela-relatorio-individual');
+          mostrarModal("ERRO", "Falha ao carregar estudantes da turma: " + (err.message || err));
+        })
+        .getDadosChamada(state.turmaId, mesAtual, null, state.perfil);
+    }
+
+    function gerarRelatorioIndividual() {
+      if (state.perfil !== 'Secretaria' && state.perfil !== 'Supervisao') {
+        return mostrarModal("ACESSO RESTRITO", "Apenas Secretaria e Supervisão podem gerar este relatório.");
+      }
+
+      const selAluno = document.getElementById('rel-ind-select-aluno');
+      const nomeEstudante = selAluno ? selAluno.value : '';
+      const dataInicio = document.getElementById('rel-ind-data-inicio')?.value || '';
+      const dataFim = document.getElementById('rel-ind-data-fim')?.value || '';
+
+      if (!nomeEstudante) {
+        return mostrarModal("ATENÇÃO", "Selecione o estudante para gerar o Relatório Individual.");
+      }
+      if (!dataInicio || !dataFim) {
+        return mostrarModal("ATENÇÃO", "Informe a Data Inicial e a Data Final do período.");
+      }
+      if (dataInicio > dataFim) {
+        return mostrarModal("ATENÇÃO", "A Data Inicial não pode ser posterior à Data Final.");
+      }
+
+      mostrarResultado('loading-inline', 'Gerando Relatório Individual', 'Consultando frequência e atestados médicos de ' + nomeEstudante + '...');
+
+      google.script.run
+        .withSuccessHandler(dados => {
+          relatorioIndividualAtual = enriquecerAlunoComListaRelInd(dados, nomeEstudante);
+          filtroRelatorioIndividual = 'todos';
+          renderizarRelatorioIndividual();
+          mostrarResultado('tela-relatorio-individual');
+        })
+        .withFailureHandler(err => {
+          mostrarResultado('tela-relatorio-individual');
+          mostrarModal("ERRO", "Não foi possível gerar o Relatório Individual: " + (err.message || err));
+        })
+        .getRelatorioIndividualAluno(state.turmaId, nomeEstudante, dataInicio, dataFim, state.perfil);
+    }
+
+    function alternarFiltroRelatorioIndividual(tipo) {
+      filtroRelatorioIndividual = tipo;
+      renderizarTabelaRelatorioIndividual();
+    }
+
+    function renderizarRelatorioIndividual() {
+      const dados = relatorioIndividualAtual;
+      if (!dados) return;
+
+      const placeholder = document.getElementById('rel-ind-placeholder');
+      const conteudo = document.getElementById('rel-ind-conteudo');
+      const btnPdf = document.getElementById('btn-exportar-rel-ind-pdf');
+      if (placeholder) placeholder.style.display = 'none';
+      if (conteudo) conteudo.style.display = 'block';
+      if (btnPdf) btnPdf.style.display = 'inline-flex';
+
+      const rotuloId = (typeof ROTULO_IDENTIFICADOR !== 'undefined' && ROTULO_IDENTIFICADOR) ? ROTULO_IDENTIFICADOR : 'SIMADE';
+      const aluno = dados.aluno || {};
+      const turma = dados.turma || {};
+      const periodo = dados.periodo || {};
+      const resumo = dados.resumo || {};
+      const atestados = Array.isArray(dados.atestados) ? dados.atestados : [];
+      const simadeExibir = String(aluno.simade || '').trim() || 'Não informado';
+
+      const badgeSituacao = aluno.inativo
+        ? '<span style="background:#f1f5f9; color:#475569; border:1px solid #cbd5e1; font-size:11px; font-weight:700; padding:3px 9px; border-radius:6px;">INATIVO</span>'
+        : '<span style="background:#ecfdf5; color:#059669; border:1px solid #a7f3d0; font-size:11px; font-weight:700; padding:3px 9px; border-radius:6px;">ATIVO</span>';
+
+      const bannerEl = document.getElementById('rel-ind-aluno-banner');
+      if (bannerEl) {
+        bannerEl.innerHTML = `
+          <div>
+            <div style="font-size:11px; font-weight:700; color:var(--brand-color); text-transform:uppercase; letter-spacing:0.5px;">Estudante</div>
+            <div style="font-size:16px; font-weight:800; color:var(--primary-text); margin-top:2px;">${escapeHtmlRelInd(aluno.nome || '')}</div>
+            <div style="display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-top:6px; font-size:12.5px; color:var(--secondary-text);">
+              <span style="background:#ede9fe; color:#5b21b6; border:1px solid #ddd6fe; font-weight:800; font-size:12px; padding:2px 9px; border-radius:6px; font-family:monospace;">
+                ${escapeHtmlRelInd(rotuloId)}: ${escapeHtmlRelInd(simadeExibir)}
+              </span>
+              <span>
+                <strong>Turma:</strong> ${escapeHtmlRelInd(turma.nome || state.turmaNome)}${turma.turno ? ' (' + escapeHtmlRelInd(turma.turno) + (turma.unidade ? ' - ' + escapeHtmlRelInd(turma.unidade) : '') + ')' : ''}
+              </span>
+            </div>
+          </div>
+          <div style="text-align:right;">
+            <div>${badgeSituacao}</div>
+            <div style="font-size:12px; font-weight:600; color:var(--secondary-text); margin-top:6px;">
+              Período: <strong style="color:var(--primary-text);">${escapeHtmlRelInd(periodo.dataInicioBR || '')} a ${escapeHtmlRelInd(periodo.dataFimBR || '')}</strong>
+            </div>
+          </div>
+        `;
+      }
+
+      const kpisEl = document.getElementById('rel-ind-kpis');
+      if (kpisEl) {
+        const freqCor = (resumo.frequenciaPercent || 0) < 75 ? 'var(--danger-color)' : 'var(--success-color)';
+        kpisEl.innerHTML = `
+          <div class="rel-ind-kpi">
+            <div class="rel-ind-kpi-label">Frequência</div>
+            <div class="rel-ind-kpi-val" style="color:${freqCor};">${resumo.frequenciaPercent ?? 100}%</div>
+          </div>
+          <div class="rel-ind-kpi">
+            <div class="rel-ind-kpi-label">Presenças (•)</div>
+            <div class="rel-ind-kpi-val" style="color:var(--success-color);">${resumo.totalPresencas ?? 0}</div>
+          </div>
+          <div class="rel-ind-kpi">
+            <div class="rel-ind-kpi-label">Faltas (F)</div>
+            <div class="rel-ind-kpi-val" style="color:var(--danger-color);">${resumo.totalFaltas ?? 0}</div>
+          </div>
+          <div class="rel-ind-kpi" style="background:#eff6ff; border-color:#bfdbfe;">
+            <div class="rel-ind-kpi-label" style="color:#1d4ed8;">Aulas c/ Atestado (A)</div>
+            <div class="rel-ind-kpi-val" style="color:#2563eb;">${resumo.totalAtestados ?? 0}</div>
+          </div>
+          <div class="rel-ind-kpi">
+            <div class="rel-ind-kpi-label">Aulas Computadas</div>
+            <div class="rel-ind-kpi-val">${resumo.aulasValidas ?? 0}</div>
+          </div>
+        `;
+      }
+
+      const countEl = document.getElementById('rel-ind-atestados-count');
+      if (countEl) {
+        countEl.innerText = `${atestados.length} atestado(s) no período`;
+      }
+
+      const atestadosEl = document.getElementById('rel-ind-atestados-lista');
+      if (atestadosEl) {
+        if (atestados.length === 0) {
+          atestadosEl.innerHTML = '<div style="padding:14px; border:1px solid var(--border-color); border-radius:var(--radius-sm); background:#f8fafc; color:var(--secondary-text); font-size:13px;">Nenhum atestado médico registrado para este estudante no período selecionado.</div>';
+        } else {
+          atestadosEl.innerHTML = atestados.map((at, idx) => {
+            const periodoTxt = at.dataInicioBR === at.dataFimBR ? at.dataInicioBR : `${at.dataInicioBR} a ${at.dataFimBR}`;
+            const obsTxt = at.observacao ? at.observacao : 'Atestado registrado na planilha (sem observação adicional).';
+            const datasLista = Array.isArray(at.datas) && at.datas.length > 0 ? at.datas.join(', ') : periodoTxt;
+            return `
+              <div class="rel-ind-atestado-card">
+                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:6px;">
+                  <strong style="font-size:13.5px; color:#1e3a8a;">Atestado #${idx + 1} • Período: ${escapeHtmlRelInd(periodoTxt)}</strong>
+                  <span style="font-size:11px; font-weight:700; color:#1d4ed8; background:#dbeafe; padding:3px 8px; border-radius:5px;">
+                    ${at.qtdAulasAbonadas || 1} aula(s) abonada(s) (${at.qtdDiasCorridos || 1} dia(s) corrido(s))
+                  </span>
+                </div>
+                <div style="font-size:12.5px; color:#1e40af; margin-bottom:4px;"><strong>Observação / Registro:</strong> ${escapeHtmlRelInd(obsTxt)}</div>
+                <div style="font-size:11.5px; color:#3b82f6;"><strong>Datas letivas abonadas:</strong> ${escapeHtmlRelInd(datasLista)}</div>
+              </div>
+            `;
+          }).join('');
+        }
+      }
+
+      renderizarTabelaRelatorioIndividual();
+    }
+
+    function renderizarTabelaRelatorioIndividual() {
+      const dados = relatorioIndividualAtual;
+      const wrapper = document.getElementById('rel-ind-tabela-wrapper');
+      if (!dados || !wrapper) return;
+
+      const btnIds = { todos: 'rel-ind-filtro-todos', F: 'rel-ind-filtro-F', A: 'rel-ind-filtro-A', P: 'rel-ind-filtro-P' };
+      Object.keys(btnIds).forEach(k => {
+        const el = document.getElementById(btnIds[k]);
+        if (el) el.classList.toggle('selected', filtroRelatorioIndividual === k);
+      });
+
+      const registros = Array.isArray(dados.registros) ? dados.registros : [];
+      const filtrados = registros.filter(r => {
+        if (filtroRelatorioIndividual === 'todos') return true;
+        if (filtroRelatorioIndividual === 'F') return r.valor === 'F';
+        if (filtroRelatorioIndividual === 'A') return r.valor === 'A';
+        if (filtroRelatorioIndividual === 'P') return r.valor === '•' || r.valor === 'P';
+        return true;
+      });
+
+      if (filtrados.length === 0) {
+        wrapper.innerHTML = '<div style="padding:18px; text-align:center; color:var(--secondary-text); font-size:13px; border:1px solid var(--border-color); border-radius:var(--radius-sm); background:#ffffff;">Nenhum registro encontrado para o período e filtro selecionados.</div>';
+        return;
+      }
+
+      const gruposMes = agruparRegistrosPorMesRelInd(filtrados);
+      const COLS_POR_BLOCO = 16;
+      const colgroupHtml = '<colgroup><col class="rel-ind-col-lbl-w">' + '<col class="rel-ind-col-dia-w">'.repeat(COLS_POR_BLOCO) + '</colgroup>';
+
+      wrapper.innerHTML = gruposMes.map(grupo => {
+        const regs = grupo.registros;
+        const pMes = regs.filter(r => r.valor === '•' || r.valor === 'P').length;
+        const fMes = regs.filter(r => r.valor === 'F').length;
+        const aMes = regs.filter(r => r.valor === 'A').length;
+        const validasMes = regs.filter(r => r.valor === '•' || r.valor === 'P' || r.valor === 'F' || r.valor === 'A').length;
+        const freqMes = validasMes > 0 ? Math.round(((validasMes - fMes) / validasMes) * 100) : 100;
+
+        let linhasBlocos = '';
+        for (let i = 0; i < regs.length; i += COLS_POR_BLOCO) {
+          const slice = regs.slice(i, i + COLS_POR_BLOCO);
+          const vazios = COLS_POR_BLOCO - slice.length;
+          const sepCls = i > 0 ? ' class="rel-ind-bloco-sep"' : '';
+
+          const tdsData = slice.map(r => {
+            const dataCurta = String(r.dataBR || '').substring(0, 5);
+            return `<th class="rel-ind-col-data" title="${escapeHtmlRelInd(r.dataBR || '')}">${escapeHtmlRelInd(dataCurta)}</th>`;
+          }).join('') + '<th class="rel-ind-col-data rel-ind-col-vazia"></th>'.repeat(vazios);
+
+          const tdsDia = slice.map(r => {
+            const diaAbrev = r.diaSemanaAbrev || abreviarDiaSemanaRelInd(r.diaSemana);
+            return `<td class="rel-ind-col-dia" title="${escapeHtmlRelInd(r.diaSemana || diaAbrev)}">${escapeHtmlRelInd(diaAbrev)}</td>`;
+          }).join('') + '<td class="rel-ind-col-dia rel-ind-col-vazia"></td>'.repeat(vazios);
+
+          const tdsReg = slice.map(r => {
+            let classeReg = 'rel-ind-reg-sem';
+            let simbolo = '--';
+            if (r.valor === '•' || r.valor === 'P') {
+              classeReg = 'rel-ind-reg-p';
+              simbolo = '•';
+            } else if (r.valor === 'F') {
+              classeReg = 'rel-ind-reg-f';
+              simbolo = 'F';
+            } else if (r.valor === 'A') {
+              classeReg = 'rel-ind-reg-a';
+              simbolo = 'A';
+            } else if (r.valor === '') {
+              classeReg = 'rel-ind-reg-sem';
+              simbolo = '-';
+            }
+            const temObs = !!(r.observacao || r.valor === 'A');
+            const marker = temObs ? '<span class="rel-ind-obs-dot">*</span>' : '';
+            const titleTxt = r.observacao
+              ? `${r.dataBR}: ${r.observacao}`
+              : (r.valor === 'A' ? `${r.dataBR}: Falta abonada por atestado médico` : (r.dataBR || ''));
+            return `<td class="rel-ind-col-reg ${classeReg}" title="${escapeHtmlRelInd(titleTxt)}">${simbolo}${marker}</td>`;
+          }).join('') + '<td class="rel-ind-col-reg rel-ind-col-vazia"></td>'.repeat(vazios);
+
+          linhasBlocos += `
+            <tr${sepCls}>
+              <th class="rel-ind-row-label">Data</th>
+              ${tdsData}
+            </tr>
+            <tr>
+              <th class="rel-ind-row-label">Dia</th>
+              ${tdsDia}
+            </tr>
+            <tr>
+              <th class="rel-ind-row-label">Reg.</th>
+              ${tdsReg}
+            </tr>
+          `;
+        }
+
+        const itensObs = regs.filter(r => r.observacao || r.valor === 'A');
+        const obsHtml = itensObs.length > 0
+          ? itensObs.map(r => {
+              const diaAbrev = r.diaSemanaAbrev || abreviarDiaSemanaRelInd(r.diaSemana);
+              let badgeCls = 'rel-ind-obs-badge-sem';
+              let simbolo = r.valor || '-';
+              if (r.valor === 'A') { badgeCls = 'rel-ind-obs-badge-a'; simbolo = 'A'; }
+              else if (r.valor === 'F') { badgeCls = 'rel-ind-obs-badge-f'; simbolo = 'F'; }
+              else if (r.valor === '•' || r.valor === 'P') { badgeCls = 'rel-ind-obs-badge-p'; simbolo = '•'; }
+              const textoObs = r.observacao || 'Falta abonada por atestado médico';
+              return `
+                <div class="rel-ind-obs-item">
+                  <span class="rel-ind-obs-badge ${badgeCls}">${escapeHtmlRelInd(simbolo)}</span>
+                  <div><strong>${escapeHtmlRelInd(r.dataBR || '')} (${escapeHtmlRelInd(diaAbrev)}):</strong> ${escapeHtmlRelInd(textoObs)}</div>
+                </div>
+              `;
+            }).join('')
+          : '<div style="color:var(--secondary-text); font-size:11.5px; font-style:italic;">Nenhuma observação registrada neste mês.</div>';
+
+        return `
+          <div class="rel-ind-mes-card">
+            <div class="rel-ind-mes-header">
+              <div class="rel-ind-mes-titulo">🗓️ ${escapeHtmlRelInd(grupo.titulo)}</div>
+              <div class="rel-ind-mes-chips">
+                <span class="rel-ind-mes-chip" style="color:#059669;">• ${pMes}</span>
+                <span class="rel-ind-mes-chip" style="color:#dc2626;">F ${fMes}</span>
+                <span class="rel-ind-mes-chip" style="color:#2563eb;">A ${aMes}</span>
+                <span class="rel-ind-mes-chip" style="color:${freqMes < 75 ? '#dc2626' : '#0f172a'};">Freq: ${freqMes}%</span>
+              </div>
+            </div>
+            <div class="rel-ind-mes-grid-wrap">
+              <table class="rel-ind-mes-tabela">
+                ${colgroupHtml}
+                <tbody>
+                  ${linhasBlocos}
+                </tbody>
+              </table>
+            </div>
+            <div class="rel-ind-mes-obs">
+              <div class="rel-ind-mes-obs-title">Observações — ${escapeHtmlRelInd(grupo.titulo)}</div>
+              ${obsHtml}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function exportarRelatorioIndividualPDFClient() {
+      if (!relatorioIndividualAtual) {
+        return mostrarModal("ATENÇÃO", "Gere o Relatório Individual antes de exportar.");
+      }
+
+      const alunoNome = (relatorioIndividualAtual.aluno && relatorioIndividualAtual.aluno.nome) ? relatorioIndividualAtual.aluno.nome : '';
+      const alunoSimade = (relatorioIndividualAtual.aluno && relatorioIndividualAtual.aluno.simade) ? relatorioIndividualAtual.aluno.simade : '';
+      const dataInicio = document.getElementById('rel-ind-data-inicio')?.value || '';
+      const dataFim = document.getElementById('rel-ind-data-fim')?.value || '';
+      const rotuloId = (typeof ROTULO_IDENTIFICADOR !== 'undefined' && ROTULO_IDENTIFICADOR) ? ROTULO_IDENTIFICADOR : 'SIMADE';
+
+      mostrarResultado('loading-inline', 'Exportando Relatório Individual', 'Preparando documento de ' + alunoNome + '...');
+
+      google.script.run
+        .withSuccessHandler(res => {
+          mostrarResultado('tela-relatorio-individual');
+          if (typeof res === 'string' && res.indexOf('application/pdf') !== -1) {
+            try {
+              const blob = base64ToBlob(res, 'application/pdf');
+              const url = URL.createObjectURL(blob);
+              const link = document.createElement('a');
+              link.href = url;
+              link.download = `Relatorio_Individual_${alunoNome.replace(/\s+/g, '_')}_${dataInicio}_a_${dataFim}.pdf`;
+              document.body.appendChild(link);
+              link.click();
+              document.body.removeChild(link);
+              URL.revokeObjectURL(url);
+            } catch (e) {
+              mostrarModal("ERRO", "Falha ao baixar o arquivo PDF gerado.");
+            }
+          } else {
+            // Modo simulador/preview offline: gera arquivo HTML imprimível agrupado por mês na horizontal
+            try {
+              const d = relatorioIndividualAtual;
+              const gruposMes = agruparRegistrosPorMesRelInd(d.registros || []);
+              const COLS_PREVIEW = 16;
+              const colgroupPrev = '<colgroup><col style="width:6.4%;">' + '<col style="width:5.85%;">'.repeat(COLS_PREVIEW) + '</colgroup>';
+              const blocosMesHtml = gruposMes.map(g => {
+                const regs = g.registros;
+                let linhasPrev = '';
+                for (let i = 0; i < regs.length; i += COLS_PREVIEW) {
+                  const slice = regs.slice(i, i + COLS_PREVIEW);
+                  const vazios = COLS_PREVIEW - slice.length;
+                  const sep = i > 0 ? ' class="sep"' : '';
+                  const thDatas = slice.map(r => `<th>${escapeHtmlRelInd(String(r.dataBR || '').substring(0, 5))}</th>`).join('') + '<th class="vazia"></th>'.repeat(vazios);
+                  const tdDias = slice.map(r => `<td class="dia">${escapeHtmlRelInd(r.diaSemanaAbrev || abreviarDiaSemanaRelInd(r.diaSemana))}</td>`).join('') + '<td class="dia vazia"></td>'.repeat(vazios);
+                  const tdRegs = slice.map(r => {
+                    const s = (r.valor === '•' || r.valor === 'P') ? '•' : (r.valor === 'F' ? 'F' : (r.valor === 'A' ? 'A' : (r.valor === '--' ? '--' : '-')));
+                    const c = (s === '•') ? 'pres' : (s === 'F' ? 'falta' : (s === 'A' ? 'atest' : 'sem'));
+                    return `<td class="${c}">${s}${(r.observacao || r.valor === 'A') ? '*' : ''}</td>`;
+                  }).join('') + '<td class="vazia"></td>'.repeat(vazios);
+                  linhasPrev += `<tr${sep}><th class="lbl">Data</th>${thDatas}</tr><tr><th class="lbl">Dia</th>${tdDias}</tr><tr><th class="lbl">Reg.</th>${tdRegs}</tr>`;
+                }
+                const obs = regs.filter(r => r.observacao || r.valor === 'A').map(r => {
+                  const dA = r.diaSemanaAbrev || abreviarDiaSemanaRelInd(r.diaSemana);
+                  return `<li><strong>${escapeHtmlRelInd(r.dataBR)} (${escapeHtmlRelInd(dA)}) [${escapeHtmlRelInd(r.valor || '-')}]:</strong> ${escapeHtmlRelInd(r.observacao || 'Falta abonada por atestado médico')}</li>`;
+                }).join('');
+                return `<div class="mes-box"><div class="mes-tit">${escapeHtmlRelInd(g.titulo)}</div><table>${colgroupPrev}<tbody>${linhasPrev}</tbody></table><div class="obs"><strong>Observações:</strong>${obs ? '<ul>' + obs + '</ul>' : ' Nenhuma observação registrada neste mês.'}</div></div>`;
+              }).join('');
+
+              const htmlPreview = `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><title>Relatório Individual - ${escapeHtmlRelInd(d.aluno.nome)}</title><style>body{font-family:Arial,sans-serif;color:#0f172a;margin:24px;}h1{font-size:18px;margin:0 0 4px;}p{margin:2px 0;font-size:13px;color:#475569;}.kpis{display:flex;gap:12px;margin:14px 0;flex-wrap:wrap;}.kpi{border:1px solid #cbd5e1;padding:8px 12px;border-radius:6px;font-size:12px;}.at{background:#eff6ff;border:1px solid #bfdbfe;padding:8px 12px;border-radius:6px;margin:8px 0;font-size:12px;}.mes-box{border:1px solid #cbd5e1;border-radius:6px;margin:12px 0;overflow:hidden;}.mes-tit{background:#f1f5f9;padding:7px 10px;font-weight:700;font-size:12px;}.mes-box table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:11px;}.mes-box th,.mes-box td{border:1px solid #cbd5e1;padding:4px 2px;text-align:center;}.mes-box tr.sep th,.mes-box tr.sep td{border-top:2px solid #94a3b8;}.lbl{text-align:left!important;padding-left:5px!important;background:#f8fafc;}.vazia{background:#ffffff;}.dia{font-size:10px;color:#475569;font-weight:700;}.pres{color:#16a34a;font-weight:700;}.falta{color:#dc2626;font-weight:700;background:#fef2f2;}.atest{color:#2563eb;font-weight:700;background:#eff6ff;}.sem{color:#64748b;}.obs{background:#f8fafc;padding:8px 10px;font-size:11.5px;border-top:1px solid #cbd5e1;}.obs ul{margin:4px 0 0 16px;padding:0;}</style></head><body><h1>RELATÓRIO INDIVIDUAL DO ESTUDANTE</h1><p><strong>Estudante:</strong> ${escapeHtmlRelInd(d.aluno.nome)} | <strong>${escapeHtmlRelInd(rotuloId)}:</strong> ${escapeHtmlRelInd(d.aluno.simade || 'Não informado')}</p><p><strong>Turma:</strong> ${escapeHtmlRelInd(d.turma.nome)} | <strong>Período:</strong> ${escapeHtmlRelInd(d.periodo.dataInicioBR)} a ${escapeHtmlRelInd(d.periodo.dataFimBR)}</p><div class="kpis"><div class="kpi"><strong>Frequência:</strong> ${d.resumo.frequenciaPercent}%</div><div class="kpi"><strong>Presenças:</strong> ${d.resumo.totalPresencas}</div><div class="kpi"><strong>Faltas:</strong> ${d.resumo.totalFaltas}</div><div class="kpi"><strong>Atestados:</strong> ${d.resumo.totalAtestados}</div></div><h3>Atestados Médicos no Período</h3>${(d.atestados && d.atestados.length) ? d.atestados.map((a,i) => `<div class="at"><strong>Atestado #${i+1}:</strong> ${escapeHtmlRelInd(a.dataInicioBR)} a ${escapeHtmlRelInd(a.dataFimBR)} (${a.qtdAulasAbonadas} aula(s)) - ${escapeHtmlRelInd(a.observacao || 'Sem observação')}</div>`).join('') : '<p>Nenhum atestado médico no período.</p>'}<h3>Detalhamento Mensal de Frequência</h3>${blocosMesHtml}</body></html>`;
+              const blobHtml = new Blob([htmlPreview], { type: 'text/html;charset=utf-8' });
+              const urlHtml = URL.createObjectURL(blobHtml);
+              const linkHtml = document.createElement('a');
+              linkHtml.href = urlHtml;
+              linkHtml.download = `Relatorio_Individual_${alunoNome.replace(/\s+/g, '_')}_${dataInicio}_a_${dataFim}.html`;
+              document.body.appendChild(linkHtml);
+              linkHtml.click();
+              document.body.removeChild(linkHtml);
+              URL.revokeObjectURL(urlHtml);
+            } catch (err) {
+              mostrarModal("AVISO", "No ambiente implantado (Google Apps Script), o botão gera o PDF oficial diretamente.");
+            }
+          }
+        })
+        .withFailureHandler(err => {
+          mostrarResultado('tela-relatorio-individual');
+          mostrarModal("ERRO", "Falha ao exportar PDF do Relatório Individual: " + (err.message || err));
+        })
+        .exportarRelatorioIndividualPDF(state.turmaId, alunoNome, dataInicio, dataFim, rotuloId, state.perfil, alunoSimade);
+    }
+
     window.confirmarGravarAtestado = confirmarGravarAtestado;
     window.alternarFiltroAtestados = alternarFiltroAtestados;
     window.filtrarListaEstudantesAtestado = filtrarListaEstudantesAtestado;
+    window.selecionarPerfil = selecionarPerfil;
+    window.processarLogin = processarLogin;
+    window.efetuarLogin = efetuarLogin;
+    window.fazerLogout = fazerLogout;
+    window.sairDeFatoSemConfirmacao = sairDeFatoSemConfirmacao;
+    window.alternarModoNavegacao = alternarModoNavegacao;
+    window.aplicarModoNavegacao = aplicarModoNavegacao;
+    window.atualizarInterface = atualizarInterface;
+    window.inicializarAplicacao = inicializarAplicacao;
+    window.fecharModal = fecharModal;
+    window.fecharConfirm = fecharConfirm;
+    window.executarAcaoCard = executarAcaoCard;
+    window.carregarTurmaSelecionada = carregarTurmaSelecionada;
+    window.abrirTelaRelatorioIndividual = abrirTelaRelatorioIndividual;
+    window.filtrarEstudantesRelatorioIndividual = filtrarEstudantesRelatorioIndividual;
+    window.definirPeriodoRelatorioIndividual = definirPeriodoRelatorioIndividual;
+    window.aoAlterarFiltrosRelatorioIndividual = aoAlterarFiltrosRelatorioIndividual;
+    window.gerarRelatorioIndividual = gerarRelatorioIndividual;
+    window.alternarFiltroRelatorioIndividual = alternarFiltroRelatorioIndividual;
+    window.exportarRelatorioIndividualPDFClient = exportarRelatorioIndividualPDFClient;
 
     function carregarStatusDosCards() {
       // Indicador de status da chamada é exclusivo do modo "CHAMADA / DIÁRIO".
